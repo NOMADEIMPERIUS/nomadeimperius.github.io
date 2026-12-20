@@ -1,38 +1,38 @@
-/* Restored first-section layout, with the established black, silver and gold palette. */
-.hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 87% 30%,#d2b2780a,transparent 48%),#070500;border-bottom:1px solid #d7b66f18}
+/* Restored first-section layout, with the established black, metallic gold and sapphire palette. */
+.hero{position:relative;overflow:hidden;background:#000000;border-bottom:1px solid #d8b55a18}
 .hero-container{display:grid;grid-template-columns:1.04fr 1fr;gap:36px;align-items:center;padding-block:44px 40px;min-height:684px}
 .hero-lead{position:relative;z-index:2;padding-block:24px;min-width:0;max-width:670px}
 .hero .eyebrow{font-size:10px;letter-spacing:.12em;display:flex;gap:12px;align-items:center}
 .hero-kicker-line{display:block;width:29px;height:1px;background:var(--gold);flex-shrink:0}
 .hero h1{font-size:clamp(48px,4.7vw,68px);line-height:1.045;letter-spacing:-.045em;margin-top:25px;font-weight:600}
 .hero h1>span{color:var(--gold-pale)}
-.hero-description{font-size:17px;line-height:1.8;color:#deded8;max-width:540px;margin-top:25px}
+.hero-description{font-size:17px;line-height:1.8;color:#dee4ea;max-width:540px;margin-top:25px}
 .hero-actions{display:flex;align-items:center;gap:13px;flex-wrap:wrap;margin-top:31px}
 .hero-actions .button{font-size:14px;min-height:54px;padding:16px 20px}
-.hero-actions .button-outline{border-color:#d7b66f40}
-.hero-note{font-size:11px;line-height:1.85;color:#b6b6ae;margin-top:22px}
-.hero-quicklinks{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:32px;padding-top:23px;border-top:1px solid #d7b66f20;max-width:570px}
+.hero-actions .button-outline{border-color:#d8b55a40}
+.hero-note{font-size:11px;line-height:1.85;color:#b9bdc3;margin-top:22px}
+.hero-quicklinks{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:32px;padding-top:23px;border-top:1px solid #d8b55a20;max-width:570px}
 .hero-quicklinks>a{display:block;min-width:0}
-.hero-quicklinks>a>span{display:block;font-size:8px;letter-spacing:.08em;color:#d7b66f;line-height:1.7}
-.hero-quicklinks strong{font-size:12px;line-height:1.6;display:flex;align-items:flex-start;gap:13px;margin-top:9px;color:#deded8;font-weight:400}
+.hero-quicklinks>a>span{display:block;font-size:8px;letter-spacing:.08em;color:#d8b55a;line-height:1.7}
+.hero-quicklinks strong{font-size:12px;line-height:1.6;display:flex;align-items:flex-start;gap:13px;margin-top:9px;color:#dee4ea;font-weight:400}
 .hero-quicklinks svg{width:14px;height:14px;color:var(--gold);margin-top:3px}
 .hero-quicklinks>a:hover strong{color:var(--gold-pale)}
 .hero-brand{margin:0;min-width:0;align-self:center;position:relative}
-.hero-brand-frame{position:relative;aspect-ratio:1;background:#070500;overflow:hidden;border:1px solid #d7b66f22;border-radius:16px;box-shadow:0 25px 70px #00000055}
+.hero-brand-frame{position:relative;aspect-ratio:1;background:#000000;overflow:hidden;border:1px solid #d8b55a22;border-radius:16px;box-shadow:0 25px 70px #00000055}
 .hero-brand-frame::after{content:'';position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 70px #00000088;pointer-events:none}
 .hero-brand-image{display:block;width:100%;height:100%;object-fit:contain}
-.hero-brand figcaption{display:flex;align-items:center;gap:20px;font-size:8px;line-height:1.6;letter-spacing:.12em;color:#d7b66f;margin-top:17px;padding-inline:2px}
-.hero-brand figcaption>i{flex:1;height:1px;background:#d2b2783a}
-.hero-baseline{display:flex;align-items:center;gap:35px;border-top:1px solid #d7b66f1e;padding-block:20px;font-size:9px;letter-spacing:.1em;color:#d7b66f}
-.hero-baseline>a{margin-left:auto;display:flex;align-items:center;gap:17px;font-size:11px;letter-spacing:0;color:#deded8}
+.hero-brand figcaption{display:flex;align-items:center;gap:20px;font-size:8px;line-height:1.6;letter-spacing:.12em;color:#d8b55a;margin-top:17px;padding-inline:2px}
+.hero-brand figcaption>i{flex:1;height:1px;background:#d9b65d3a}
+.hero-baseline{display:flex;align-items:center;gap:35px;border-top:1px solid #d8b55a1e;padding-block:20px;font-size:9px;letter-spacing:.1em;color:#d8b55a}
+.hero-baseline>a{margin-left:auto;display:flex;align-items:center;gap:17px;font-size:11px;letter-spacing:0;color:#dee4ea}
 .hero-baseline svg{width:16px;height:16px}
 .quick-services{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;padding-block:27px 31px}
-.quick-services>a{position:relative;display:flex;align-items:center;gap:17px;min-height:96px;padding:16px 22px;border-left:1px solid #d7b66f20;transition:background .2s}
+.quick-services>a{position:relative;display:flex;align-items:center;gap:17px;min-height:96px;padding:16px 22px;border-left:1px solid #d8b55a20;transition:background .2s}
 .quick-services>a:first-child{border-left:0;padding-left:0}
 .quick-services>a:last-child{padding-right:0}
-.quick-services>a:hover{background:#d2b27808}
+.quick-services>a:hover{background:#d9b65d08}
 .quick-services>a>svg:first-child{color:var(--gold);width:27px;height:27px}
-.quick-services>a>svg:last-child{width:16px;height:16px;margin-left:auto;color:#d7b66f}
+.quick-services>a>svg:last-child{width:16px;height:16px;margin-left:auto;color:#d8b55a}
 .quick-services>a>span{font-size:14px;line-height:1.4;font-weight:600;min-width:0}
 .quick-services small{display:block;color:var(--muted);font-weight:400;font-size:11px;line-height:1.65;margin-top:7px}
 @media(max-width:1200px){
@@ -61,8 +61,8 @@
 .quick-services>a{min-height:93px;border-left:0;padding-inline:19px}
 .quick-services>a:first-child{padding-left:19px}
 .quick-services>a:last-child{padding-right:19px}
-.quick-services>a:nth-child(2n){border-left:1px solid #d7b66f20}
-.quick-services>a:nth-child(n+3){border-top:1px solid #d7b66f20}
+.quick-services>a:nth-child(2n){border-left:1px solid #d8b55a20}
+.quick-services>a:nth-child(n+3){border-top:1px solid #d8b55a20}
 .quick-services>a>span{font-size:15px}
 .quick-services>a>svg:last-child{display:block}
 }
@@ -89,7 +89,7 @@
 @media(max-width:480px){
 .hero-container{padding-block:18px 28px;gap:20px}
 .hero-brand{width:min(330px,100%)}
-.hero-brand-frame{border-color:#d7b66f2a}
+.hero-brand-frame{border-color:#d8b55a2a}
 .hero .eyebrow{font-size:8px;gap:9px;letter-spacing:.07em}
 .hero h1{font-size:44px}
 .hero-description{font-size:15px;line-height:1.85;margin-top:22px}
